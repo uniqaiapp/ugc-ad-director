@@ -259,6 +259,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the local checks (`python3 tests/run.
 
 [MIT](LICENSE) © UniqAI for code and examples; `references/` is CC BY 4.0.
 
+Which paths are MIT and which are CC BY 4.0: see [NOTICE](NOTICE).
+
 ---
 
 <div align="center">

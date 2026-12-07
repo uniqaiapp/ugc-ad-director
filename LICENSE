@@ -1,12 +1,4 @@
-This repository is dual-licensed.
-
-- Code, tests, examples, SKILL.md and agent adapters (everything except `references/`): MIT License (section 1).
-- `references/` (hook library, structure, compliance notes, prompt patterns): Creative Commons Attribution 4.0 International (section 2).
-  Attribution: "UniqAI, https://github.com/uniqaiapp/ugc-ad-director".
-
-================================================================================
-1. MIT License
-================================================================================
+MIT License
 
 Copyright (c) 2026 UniqAI
 
@@ -27,17 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-================================================================================
-2. Creative Commons Attribution 4.0 International (CC BY 4.0) — references/
-================================================================================
-
-Copyright (c) 2026 UniqAI
-
-The material in `references/` is licensed under the Creative Commons
-Attribution 4.0 International License. You are free to share and adapt it for
-any purpose, including commercially, provided you give appropriate credit
-("UniqAI, https://github.com/uniqaiapp/ugc-ad-director"), link to the license,
-and indicate if changes were made.
-
-Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
